@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\sakura\\\\Downloads\\\\groupproject-team_6-main\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "PowerShell(ls -Recurse -Directory \"c:\\\\Users\\\\sakura\\\\Downloads\\\\groupproject-team_6-main\" | Select-Object -ExpandProperty FullName | Where-Object { $_ -notmatch \"\\\\.git|node_modules|\\\\.npm\" })"
+    ]
+  }
+}

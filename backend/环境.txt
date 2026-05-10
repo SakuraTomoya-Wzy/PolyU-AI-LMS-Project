@@ -1,0 +1,23 @@
+# PostgreSQL 17 配置
+DB_USER=sepg5241
+DB_PASSWORD=NXbKfMkk3xCh2iz
+DB_HOST=pg17-for-project.ch0c2gggqjfb.ap-east-1.rds.amazonaws.com
+DB_PORT=5432
+DB_NAME=db5241
+
+# 完整的数据库URL
+DATABASE_URL=postgresql://sepg5241:NXbKfMkk3xCh2iz@pg17-for-project.ch0c2gggqjfb.ap-east-1.rds.amazonaws.com:5432/db5241
+
+
+#jwt key
+DEFAULT_SECRET_KEY=this_is_my_jwt_key
+
+# AWS S3 配置
+OSS_URL=https://edee85615aecb5e697676a8e4b99b1f8.r2.cloudflarestorage.com
+AWS_ACCESS_KEY_ID=0f70788eef732909bf397d365d85bab7
+AWS_SECRET_ACCESS_KEY=33e46bdf9c7f1a6d68433fede1fa4dbaf2d56921f9ba38e191e5f78312bcfd1e
+
+
+#AI Key
+POE_API_KEY=T965nLiLU0hAfxc_f_3SELcF3D94rq_xckjzd0cFmYw
+POE_BASE_URL=https://api.poe.com/v1
